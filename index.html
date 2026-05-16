@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>David Kobylinskiy - Video Game Timeline</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>The Evolution of Video Games</h1>
+    </div>
+
+    <div class="description">
+
+        <p>
+            Video games have evolved from simple arcade machines into massive online
+            experiences enjoyed by millions of people worldwide. This timeline
+            highlights some of the most important stages in gaming history.
+        </p>
+
+        <a href="https://www.playstation.com/" target="_blank">
+            Visit the PlayStation Website
+        </a>
+
+        <ul>
+            <li>Arcade gaming</li>
+            <li>Home gaming consoles</li>
+            <li>Online multiplayer games</li>
+            <li>Virtual reality and esports</li>
+        </ul>
+
+        <p>
+            <i>Move the slider below to explore the timeline.</i>
+        </p>
+
+    </div>
+
+    <div class="timeline-container">
+
+        <input type="range" min="0" max="3" value="0" id="timelineSlider">
+
+        <div class="scene">
+
+            <p id="date" class="date"></p>
+
+            <h2 id="headline"></h2>
+
+            <img id="sceneImage" src="" alt="Timeline Image">
+
+            <p id="sceneText"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
